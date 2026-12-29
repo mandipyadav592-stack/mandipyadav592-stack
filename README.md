@@ -33,25 +33,34 @@ I am pursuing a B.E. in Computer Engineering and building practical projects whi
 
 ## Featured Projects
 
-### [BugTrack Lite](https://github.com/mandipyadav592-stack/BugTrack-Lite)
+### Software Development
+
+#### [BugTrack Lite](https://github.com/mandipyadav592-stack/BugTrack-Lite)
 A MERN application for creating, searching, filtering, updating, and deleting bug reports, with dashboard statistics and MongoDB persistence.
 
 **Stack:** React, Vite, Node.js, Express, MongoDB, Mongoose
 
-### [TalentAI — Job Portal](https://github.com/mandipyadav592-stack/Ai-job-portal)
+#### [TalentAI — Job Portal](https://github.com/mandipyadav592-stack/Ai-job-portal)
 A job portal project with candidate/recruiter workflows and resume-related analysis utilities. The resume and job-matching utilities currently use rule-based logic.
 
 **Stack:** React, Vite, Python, FastAPI, SQLAlchemy
 
-### [ATM Transaction Analysis Dashboard](https://github.com/mandipyadav592-stack/Atm-Transaction-Analysis-Dashboard)
+#### [FreelanceHub](https://github.com/mandipyadav592-stack/freelancehub)
+A freelance marketplace prototype with a React/TypeScript frontend, sign-in and sign-up screens, client and freelancer dashboard routes, and backend modules for marketplace workflows. Backend startup and end-to-end integrations still need verification.
+
+**Stack:** React, TypeScript, Vite, Node.js, Express, MongoDB
+
+#### [Java Practice Projects](https://github.com/mandipyadav592-stack/java-project-)
+A collection of Java console exercises covering input/output, conditions, loops, arrays, matrix operations, calculations, and beginner banking logic.
+
+**Stack:** Java
+
+### Data Analytics
+
+#### [ATM Transaction Analysis Dashboard](https://github.com/mandipyadav592-stack/Atm-Transaction-Analysis-Dashboard)
 A Power BI report for exploring ATM transaction trends, success/failure patterns, and operational KPIs.
 
 **Stack:** Power BI
-
-### [Java Practice Projects](https://github.com/mandipyadav592-stack/java-project-)
-A collection of Java exercises covering programming fundamentals, OOP, arrays, loops, matrices, and problem-solving.
-
-**Stack:** Java
 
 ## Currently Learning
 
