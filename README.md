@@ -1,106 +1,76 @@
 <div align="center">
 
-# Hi, I'm Mandip Yadav 👋
+# Hi, I'm Mandip Yadav
 
 ### Computer Engineering Student | Software Development | Data Analytics
 
-I enjoy building practical applications, working with data, and learning how software systems are designed and deployed.
+I am pursuing a B.E. in Computer Engineering and building practical projects while strengthening my programming, problem-solving, and software development fundamentals.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mandipyadav/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/mandipyadav592-stack)
+[LinkedIn](https://www.linkedin.com/in/mandipyadav/) · [GitHub](https://github.com/mandipyadav592-stack)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Pursuing a **B.E. in Computer Engineering** (Mumbai University, 2023–2027).
-- 💻 Practising **Java, Python, SQL, and problem-solving**.
-- 📊 Have internship experience in **data science and data visualisation**.
-- 🛠️ Build projects across backend development, web applications, databases, and analytics.
-- ☁️ Exploring **AWS and cloud-based application deployment**.
-- 🎯 Focused on strengthening my fundamentals and becoming a dependable software engineer.
+- 🎓 B.E. Computer Engineering, Mumbai University (2023–2027).
+- 💻 Learning and practising Java, Python, SQL, and Data Structures & Algorithms.
+- 📊 Internship experience in data science and data visualisation.
+- 🛠️ Interested in backend development, full-stack applications, and data analytics.
+- ☁️ Exploring AWS and cloud deployment.
+- 🤝 I use AI tools as development assistants, then review, test, and work to understand the code I include in my projects.
 
-## 🧰 Technologies & Tools
+## Skills & Tools
 
-**Programming**
-  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+**Programming:** Java, Python, JavaScript, SQL  
+**Web & Backend:** React, Node.js, Express.js, FastAPI  
+**Databases:** MySQL, MongoDB, SQLite  
+**Data & Cloud:** Pandas, Power BI, AWS fundamentals  
+**Tools:** Git, GitHub, VS Code
 
-**Development & Databases**
+*I am actively improving these skills; this list includes technologies I have used in coursework or projects and does not imply expert-level proficiency in every tool.*
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+## Featured Projects
 
-**Data, Cloud & Tools**
+### [BugTrack Lite](https://github.com/mandipyadav592-stack/BugTrack-Lite)
+A MERN application for creating, searching, filtering, updating, and deleting bug reports, with dashboard statistics and MongoDB persistence.
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+**Stack:** React, Vite, Node.js, Express, MongoDB, Mongoose
 
-## 🚀 Featured Projects
+### [TalentAI — Job Portal](https://github.com/mandipyadav592-stack/Ai-job-portal)
+A job portal project with candidate/recruiter workflows and resume-related analysis utilities. The resume and job-matching utilities currently use rule-based logic.
 
-### 1. [BugTrack Lite](https://github.com/mandipyadav592-stack/BugTrack-Lite)
-A full-stack MERN bug-tracking application.
+**Stack:** React, Vite, Python, FastAPI, SQLAlchemy
 
-- Create, view, update, and delete bug reports.
-- Search and filter by status and priority.
-- Dashboard statistics with MongoDB persistence.
-- **Tech:** React, Vite, Node.js, Express, MongoDB, Mongoose.
+### [ATM Transaction Analysis Dashboard](https://github.com/mandipyadav592-stack/Atm-Transaction-Analysis-Dashboard)
+A Power BI report for exploring ATM transaction trends, success/failure patterns, and operational KPIs.
 
-### 2. [TalentAI — AI Job Portal](https://github.com/mandipyadav592-stack/Ai-job-portal)
-A job-portal application with candidate and recruiter workflows.
+**Stack:** Power BI
 
-- Job discovery and application-management features.
-- Resume analysis, skill-gap insights, and job-match utilities.
-- Python API with a React frontend.
-- **Tech:** Python, FastAPI, React, Vite, SQLAlchemy, SQL.
+### [Java Practice Projects](https://github.com/mandipyadav592-stack/java-project-)
+A collection of Java exercises covering programming fundamentals, OOP, arrays, loops, matrices, and problem-solving.
 
-### 3. [ATM Transaction Analysis Dashboard](https://github.com/mandipyadav592-stack/Atm-Transaction-Analysis-Dashboard)
-A Power BI dashboard project for exploring ATM transaction activity.
+**Stack:** Java
 
-- Examine transaction success and failure patterns.
-- Explore ATM performance and transaction trends.
-- Interactive filters for date, ATM, and location.
-- **Tech:** Power BI.
+## Currently Learning
 
-### 4. [Java Practice Projects](https://github.com/mandipyadav592-stack/java-project-)
-A collection of Java exercises covering programming fundamentals.
+- Data Structures & Algorithms using Java
+- Core Java, OOP, and Collections
+- SQL joins, subqueries, and window functions
+- Python programming and data analysis with pandas
+- REST APIs and backend development
+- AWS cloud fundamentals
 
-- OOP and control-flow practice.
-- Arrays, matrices, loops, and pattern programs.
-- Small console-based problem-solving exercises.
-- **Tech:** Java.
+## Career Interests
 
-## 📚 Currently Learning
+I am looking for internship and entry-level opportunities in software development, backend engineering, and data analytics.
 
-- Data Structures & Algorithms in Java
-- SQL queries, joins, subqueries, and window functions
-- REST API development and backend fundamentals
-- Python data analysis with pandas
-- Cloud fundamentals with AWS
+## Connect
 
-## 🤝 Let's Connect
-
-I'm interested in learning opportunities, internships, and entry-level roles in software development, backend engineering, and data-related roles.
-
-- **LinkedIn:** [linkedin.com/in/mandipyadav](https://www.linkedin.com/in/mandipyadav/)
-- **GitHub:** [github.com/mandipyadav592-stack](https://github.com/mandipyadav592-stack)
+- LinkedIn: [linkedin.com/in/mandipyadav](https://www.linkedin.com/in/mandipyadav/)
+- GitHub: [github.com/mandipyadav592-stack](https://github.com/mandipyadav592-stack)
 
 ---
 
-<div align="center">
-
-*“Learn by building. Improve by reviewing. Grow by staying consistent.”*
-
-</div>
+*Learn by building. Improve by testing. Grow through consistency.*
